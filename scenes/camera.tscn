@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://k7p3xdbuthmc"]
+
+[ext_resource type="Script" uid="uid://dvwi3qda1y72h" path="res://sqript/camera.gd" id="1_cvpoc"]
+
+[node name="Camera" type="Camera2D" unique_id=1878942399]
+script = ExtResource("1_cvpoc")

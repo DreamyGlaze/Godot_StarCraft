@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dq7iiokpskm1g"]
+
+[node name="PathfindingSystem" type="Node2D" unique_id=1740835815]

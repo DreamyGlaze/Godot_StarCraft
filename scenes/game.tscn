@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://crqu3dtfgf6pu"]
+
+[ext_resource type="PackedScene" uid="uid://qfhehhm3ecog" path="res://scenes/unity.tscn" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://k7p3xdbuthmc" path="res://scenes/camera.tscn" id="2_lnu2h"]
+
+[node name="Game" type="Node2D" unique_id=2036139552]
+
+[node name="unity" parent="." unique_id=2042356152 instance=ExtResource("1_yqjtg")]
+
+[node name="Camera" parent="." unique_id=1878942399 instance=ExtResource("2_lnu2h")]
+move_speed = 600.0

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://qfhehhm3ecog"]
+
+[ext_resource type="Script" uid="uid://dc3apdmw6yk8p" path="res://sqript/unity.gd" id="1_p2jv5"]
+[ext_resource type="Texture2D" uid="uid://d3lvussu1x7tu" path="res://icon.svg" id="2_qc1l5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xk8d4"]
+atlas = ExtResource("2_qc1l5")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ogq8d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xk8d4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ogq8d"]
+radius = 62.0
+
+[node name="unity" type="CharacterBody2D" unique_id=2042356152]
+script = ExtResource("1_p2jv5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=957463338]
+sprite_frames = SubResource("SpriteFrames_ogq8d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=330164059]
+shape = SubResource("CircleShape2D_ogq8d")
